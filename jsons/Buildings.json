@@ -19,7 +19,7 @@
     "hurryCostModifier": 40,
     "maintenance": 0,
     "uniques": [
-                "[+1 Happiness] [in all cities]", 
+                "[+4 Happiness] [in all cities]", 
                 "Never destroyed when the city is captured",
                 "May choose [1] additional [Founder] beliefs when [founding] a religion", 
                 "[+10]% Great Person generation [in all cities]",
@@ -34,8 +34,8 @@
     "cost": 40,
     "maintenance": 0,
     "uniques": [
-                "[+1 Food] from [Farm] tiles [in this city] <in [Hill] tiles>",
-                "[+2 Food] from [Farm] tiles without [Hill] [in this city] <in [River] tiles>",
+                "[+2 Food] from [Farm] tiles [in this city] <in [Hill] tiles>",
+                "[+4 Food] from [Farm] tiles without [Hill] [in this city] <in [River] tiles>",
                 "Unbuildable",
                 "Unsellable"
                ]
@@ -61,6 +61,7 @@
     "uniqueTo": "China",
     "replaces": "Temple",
     "faith": 2,
+	"food": 5  
     "requiredBuilding": "Shrine",
     "maintenance": 2,
     "hurryCostModifier": 25,
@@ -78,7 +79,7 @@
     "replaces": "Grand Temple",
     "cost": 200,
     "culture": 2,
-    "greatPersonPoints": {"Great Prophet": 1},
+    "greatPersonPoints": {"Great Prophet": 5},
     "faith": 8,
     "uniques": [
                 "Requires a [Temple] in all cities", 
@@ -142,7 +143,7 @@
     "uniques": [
                 "[1] Unit Supply per [3] population [in this city]",
                 "Free [Spearman] appears <before discovering [Gunpowder]>",
-                "Free [Gunpowder] appears <after discovering [Gunpowder]>",
+                "Free [Musketman] appears <after discovering [Gunpowder]>",
                 "Destroyed when the city is captured"
                ]
   }
@@ -188,8 +189,8 @@
     "uniques": [
                 "Destroyed when the city is captured",
                 "All newly-trained [non-air] units [in this city] receive the [Morale] promotion", 
-                "[+10]% Production when constructing [Military] units [in this city] <when at war>",
-                "[Wounded] Units adjacent to this city heal [+2] HP per turn when healing <when not at war>"
+                "[+13]% Production when constructing [Military] units [in this city] <when at war>",
+                "[Wounded] Units adjacent to this city heal [+20] HP per turn when healing <when not at war>"
                ],
     "requiredTech": "Metal Casting"
   },
@@ -215,7 +216,7 @@
     "uniqueTo": "China",
     "replaces": "Opera House",
     "culture": 2,
-    "food":2,
+    "food": 10,
     "specialistSlots": {"Artist": 1},
     "hurryCostModifier": 10,
     "requiredBuilding": "Amphitheater",
@@ -234,12 +235,12 @@
     "replaces": "University",
     "maintenance": 2,
     "hurryCostModifier": 15,
-    "percentStatBonus": {"science": 33},
-    "specialistSlots": {"Scientist": 2},
+    "percentStatBonus": {"science": 38},
+    "specialistSlots": {"Scientist": 3},
     "requiredBuilding": "Library",
     "uniques": [
                 "[1] units cost no maintenance <when not at war>",
-                "Quantity of strategic resources produced by the empire +[+25]% <when at war>"
+                "Quantity of strategic resources produced by the empire +[+35]% <when at war>"
                ],
     "requiredTech": "Education"
   },
@@ -251,15 +252,15 @@
     "science": 2,
     "culture": 2,
     "faith":2,
-    "greatPersonPoints": {"Great Scientist": 1},
+    "greatPersonPoints": {"Great Scientist": 2},
     "isNationalWonder": true,
     "uniques": [
                 "Requires a [University] in all cities", 
                 "Free Technology", 
-                "Cost increases by [30] per owned city",
+                "Cost increases by [10] per owned city",
                 "May choose [1] additional belief(s) of any type when [enhancing] a religion",
                 "May buy [Great General] units for [500] [Faith] [in this city] <when not at war>",
-                "[+25]% Production when constructing [Military] units [in all cities] <when at war>"
+                "[+50]% Production when constructing [Military] units [in all cities] <when at war>"
                ],
     "requiredTech": "Education"
   },
@@ -273,8 +274,8 @@
     "maintenance": 3,
     "uniques": [
                 "Destroyed when the city is captured", 
-                "[+5]% Production when constructing [Military] units [in this city] <when at war>", 
-                "[Gold] cost of purchasing [Military] units [-2]% <when at war>",
+                "[+50]% Production when constructing [Military] units [in this city] <when at war>", 
+                "[Gold] cost of purchasing [Military] units [-10]% <when at war>",
                 "[+1 Science, +2 Culture] [in this city] <when not at war>" 
                ],
    "requiredTech": "Acoustics"
@@ -284,9 +285,9 @@
     "uniqueTo": "China",
     "replaces": "Workshop",
     "maintenance": 1,
-    "production": 2,
+    "production": 4,
     "science":1,
-    "specialistSlots": {"Engineer": 1},
+    "specialistSlots": {"Engineer": 2},
     "hurryCostModifier": 25,
     "percentStatBonus": {"production": 10},
     "requiredTech": "Metal Casting"
@@ -304,7 +305,7 @@
     "requiredNearbyImprovedResources": ["Gold Ore", "Silver", "Copper", "Iron"],
     "hurryCostModifier": 25,
     "uniques": [
-                "[+1 Gold] per [5] population [in all cities]"
+                "[+3 Gold] per [5] population [in all cities]"
                ],
    "requiredTech": "Currency"
   },
@@ -317,10 +318,10 @@
     "uniques": [
                 "[+15]% Production towards any buildings that already exist in the Capital <when not at war>",
                 "All newly-trained [non-air] units [in this city] receive the [Honored Sons] promotion <when not at war>",
-                "[Gold] cost of purchasing [All] buildings [-2]% <when not at war>",
-                "[+20]% Production when constructing [Military] units [in this city] <when at war>",
+                "[Gold] cost of purchasing [All] buildings [-20]% <when not at war>",
+                "[+35]% Production when constructing [Military] units [in this city] <when at war>",
                 "All newly-trained [non-air] units [in this city] receive the [Death Ground] promotion <when at war>",
-                "[Gold] cost of purchasing [Military] units [-2]% <when at war>",
+                "[Gold] cost of purchasing [Military] units [-20]% <when at war>",
                 "Destroyed when the city is captured"
               ],
    "requiredTech": "Writing",
