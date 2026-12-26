@@ -8,13 +8,13 @@
       "happiness": 6,
       "production": 10,
       "science": 10,
-      "military": 3,
+      "military": 5,
       "aggressive": 1,
       "declareWar": 1,
       "commerce": 7,
       "diplomacy": 7,
       "loyal": 7,
-      "expansion": 4,
+      "expansion": 6,
 
       "priorities": {
           "Tradition": 10,
