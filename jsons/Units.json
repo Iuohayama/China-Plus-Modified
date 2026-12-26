@@ -1,0 +1,14 @@
+[
+{
+		"name": "China Settler",
+    "uniqueTo": "China",
+    "replaces": "Settler",
+    "unitType": "Civilian",
+		"movement": 3,
+		"cost": 50,
+		"requiredTech": "Agriculture",
+		"uniques": ["Founds a new city <by consuming this unit>",
+			"Requires at least [2] population"],
+		"hurryCostModifier": 10
+}
+]
