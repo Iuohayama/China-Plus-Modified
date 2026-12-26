@@ -27,5 +27,9 @@
           "Freedom": 1,
           "Autocracy": 1,
           "Order": 10
+      },
+      "civilopediaText": [
+          {"text": "The civilization of peace and beauty."}
+      ]
 }
-  ]
+]
