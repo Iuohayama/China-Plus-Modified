@@ -1,0 +1,31 @@
+[
+{
+      "name": "Wu Zeitan",
+      "culture": 7,
+      "faith": 5,
+      "food": 8,
+      "gold": 8,
+      "happiness": 6,
+      "production": 10,
+      "science": 10,
+      "military": 3,
+      "aggressive": 1,
+      "declareWar": 1,
+      "commerce": 7,
+      "diplomacy": 7,
+      "loyal": 7,
+      "expansion": 4,
+
+      "priorities": {
+          "Tradition": 10,
+          "Liberty": 5,
+          "Honor": 3,
+          "Commerce": 6,
+          "Patronage": 6,
+          "Piety": 4,
+          "Rationalism": 10,
+          "Freedom": 1,
+          "Autocracy": 1,
+          "Order": 10
+      }
+  ]
