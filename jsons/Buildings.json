@@ -19,7 +19,7 @@
     "hurryCostModifier": 40,
     "maintenance": 0,
     "uniques": [
-                "[+4 Happiness] [in all cities]", 
+                "[+2 Happiness] [in all cities]", 
                 "Never destroyed when the city is captured",
                 "May choose [1] additional [Founder] beliefs when [founding] a religion", 
                 "[+10]% Great Person generation [in all cities]",
@@ -235,7 +235,7 @@
     "replaces": "University",
     "maintenance": 2,
     "hurryCostModifier": 15,
-    "percentStatBonus": {"science": 38},
+    "percentStatBonus": {"science": 32},
     "specialistSlots": {"Scientist": 3},
     "requiredBuilding": "Library",
     "uniques": [
