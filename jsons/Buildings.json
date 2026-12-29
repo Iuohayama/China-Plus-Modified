@@ -236,7 +236,7 @@
     "maintenance": 2,
 	"cost": 100,  
     "hurryCostModifier": 15,
-    "percentStatBonus": {"science": 28},
+    "percentStatBonus": {"science": 18},
     "specialistSlots": {"Scientist": 3},
     "requiredBuilding": "Library",
     "uniques": [
@@ -250,7 +250,7 @@
     "uniqueTo": "China",
     "replaces": "Oxford University",
     "cost": 125,
-    "science": 2,
+    "science": 4,
     "culture": 2,
     "faith":2,
     "greatPersonPoints": {"Great Scientist": 2},
